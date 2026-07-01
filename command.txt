@@ -1,0 +1,4 @@
+.\security_env\Scripts\Activate.ps1
+
+python webcam_action_test.py
+
