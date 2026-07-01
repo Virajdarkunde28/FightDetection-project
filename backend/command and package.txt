@@ -1,0 +1,43 @@
+python -m venv deepface_env
+.\deepface_env\Scripts\Activate.ps1
+
+
+pip install deepface
+pip install tf-keras
+pip install torch torchvision
+
+https://github.com/serengil/deepface
+
+
+
+deepfake detection model
+
+https://drive.google.com/drive/folders/1UX8jXUXyEjhLLZ38tcgOwGsZ6XFSLDJ-
+
+repo
+https://github.com/abhijithjadhav/Deepfake_detection_using_deep_learning/tree/master/Django%20Application
+
+
+
+https://huggingface.co/prithivMLmods/deepfake-detector-model-v1
+
+https://huggingface.co/rahulshendre/deepfake-detector-model-v1
+
+https://huggingface.co/pranjal-pravesh/prithivML-deepfake-detector-model-v1
+
+
+
+
+
+
+
+
+https://github.com/onurhanakbulut/deepfake-video-detection
+
+
+https://github.com/stormneonnightraven4640692/DeepFake-AI-RealTime
+
+
+
+
+https://www.kapwing.com/video-editor/ai-quiz

@@ -1,0 +1,28 @@
+aur bolo ki only keep this features
+Criminal detection
+Criminal tracking
+Crime prevention
+Suspicious activity monitoring
+Weapon detection
+Multi-camera monitoring
+Emotion detection
+Blockchain-secured evidence management
+
+
+
+
+
+
+i have done some try work undersatnd every things and every output and try to map it with my project as i have told you.
+
+i have this folder and file 
+
+PS C:\Users\viraj\Downloads\New folder\backend> .\deepface_env\Scripts\Activate.ps1
+
+(deepface_env) PS C:\Users\viraj\Downloads\New folder\backend>
+
+i have not initiallised frontend but we will do it in New folder where backend is there.
+
+NOTE: i have done some installation and try code in backend just to test the how it working. 
+
+just read and undersatnd it and reply ready only.

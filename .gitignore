@@ -1,3 +1,6 @@
 deepface_env
 models
 security_env
+backend/pretrained.zip
+*.zip
+.mp4
